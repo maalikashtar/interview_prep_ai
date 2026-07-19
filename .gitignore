@@ -1,0 +1,39 @@
+# ---------- General ----------
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# ---------- Python / backend (uv) ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.uv/
+uv.lock.bak
+*.db
+*.sqlite3
+backend/interview_prep.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Node / frontend ----------
+node_modules/
+dist/
+dist-ssr/
+frontend/.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Editors ----------
+.vscode/
+.idea/
+*.swp
